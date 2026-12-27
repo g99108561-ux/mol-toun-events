@@ -1,1 +1,11 @@
 
+{
+  "events": {
+    "spin": { "active": true, "title": "عجلة الحظ 🎡", "rewards": [100, 300, 500, 1000, 2000, 5000] },
+    "doubleCash": { "active": true, "title": "فلوس مضاعفة x2 💰" },
+    "infiniteSauce": { "active": false, "title": "صوصات ما كتساليش 🧴" }
+  },
+  "extraCodes": {
+    "EID2027": 5000
+  }
+}
