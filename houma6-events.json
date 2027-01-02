@@ -1,3 +1,7 @@
+"gemCodes": {
+  "GEM100K-H6": 100000,
+  "GEM100K-2027": 100000
+}
 "serialDbUrl": "https://houma6-default-rtdb.firebaseio.com"
 "serialDbUrl": "https://your-project-default-rtdb.firebaseio.com"
 {
